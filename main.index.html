@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+    <title>AI Daily Hub – Latest AI News, Tools, Tutorials & Benchmarks</title>
+    <meta name="description" content="AI Daily Hub publishes fresh Artificial Intelligence news, ChatGPT, Gemini & Claude updates, 50+ AI tools directory, deep learning tutorials, and prompt engineering guides every day." />
+    <meta name="keywords" content="Artificial Intelligence, AI News, AI Tools, ChatGPT, Google Gemini, Claude AI, OpenAI, Machine Learning, Deep Learning, Prompt Engineering, AI Coding, Generative AI" />
+    <meta name="author" content="AI Daily Hub Editorial Team" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://aidailyhub.com/" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://aidailyhub.com/" />
+    <meta property="og:title" content="AI Daily Hub – Daily Artificial Intelligence Intelligence & Tools" />
+    <meta property="og:description" content="Stay ahead with fresh AI news, interactive AI tool comparisons, prompt guides, and deep technical tutorials." />
+    <meta property="og:image" content="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="AI Daily Hub – Daily AI Intelligence" />
+    <meta name="twitter:description" content="Stay ahead with fresh AI news, interactive AI tool comparisons, prompt guides, and deep technical tutorials." />
+    <meta name="twitter:image" content="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80" />
+
+    <!-- PWA & Theme -->
+    <link rel="manifest" href="/manifest.json" />
+    <meta name="theme-color" content="#0f172a" />
+    <link rel="apple-touch-icon" href="/icon-192.png" />
+
+    <!-- Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+    <!-- Schema.org JSON-LD -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "AI Daily Hub",
+      "url": "https://aidailyhub.com",
+      "description": "Daily source for Artificial Intelligence news, tools, research, tutorials, and benchmarks."
+    }
+    </script>
+
+    <!-- Dark Mode Initializer -->
+    <script>
+      (function() {
+        const theme = localStorage.getItem('theme');
+        if (theme === 'light') {
+          document.documentElement.classList.remove('dark');
+        } else {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+  </head>
+  <body class="bg-slate-950 text-slate-100 antialiased selection:bg-blue-600 selection:text-white min-h-screen flex flex-col font-sans">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+    <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('/sw.js').catch(() => {});
+        });
+      }
+    </script>
+  </body>
+</html>

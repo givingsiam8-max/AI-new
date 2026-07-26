@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://aidailyhub.com/sitemap.xml

@@ -1,0 +1,23 @@
+{
+  "short_name": "AI Daily Hub",
+  "name": "AI Daily Hub – Production AI News, Tools & Education",
+  "description": "Stay ahead in Artificial Intelligence with daily news, curated AI tools, deep tutorials, benchmarks, and research.",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "/icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#0f172a",
+  "theme_color": "#2563eb",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "categories": ["news", "education", "technology", "productivity"]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "AI Daily Hub",
+  "description": "Production-ready AI news, tools directory, educational guides, reviews, and interactive AI suite updated daily.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
